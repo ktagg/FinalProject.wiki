@@ -8,7 +8,7 @@
 ***
 
 1. 
-![](https://i.imgur.com/R9AARCq.png)
+![](https://imgur.com/uFlmufK)
 
 2.
 
