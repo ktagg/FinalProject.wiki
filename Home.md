@@ -16,7 +16,7 @@
  
 **UML State Diagrams**
 ***
-1. ![](https://imgur.com/uFlmufK)
+1. ![](https://i.imgur.com/uFlmufK.png)
 2.
 ***
 
