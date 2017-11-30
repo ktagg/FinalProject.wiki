@@ -7,10 +7,10 @@
 **UML Activity Diagrams**
 ***
 
-1. 
-![](https://i.imgur.com/VCHbWyU.png)
+1. Gameplay Activity Diagram
+![](https://i.imgur.com/OKd6tmP.png)
 
-2.
+2. 
 
 ***
  
