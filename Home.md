@@ -1,6 +1,6 @@
 ****UML Class Diagram****
 ***
-![](https://i.imgur.com/Zn01emW.jpg)
+![](https://i.imgur.com/APpA8qg.png)
 
 ***
 
