@@ -8,7 +8,7 @@
 ***
 
 1. 
-![](https://imgur.com/uFlmufK)
+![](https://i.imgur.com/R9AARCq.png)
 
 2.
 
@@ -16,7 +16,7 @@
  
 **UML State Diagrams**
 ***
-1. ![](https://imgur.com/a/Hs0jd)
+1. 
 2.
 ***
 
