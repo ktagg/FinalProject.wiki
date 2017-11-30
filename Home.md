@@ -7,7 +7,8 @@
 **UML Activity Diagrams**
 ***
 
-1. ![](https://i.imgur.com/VCHbWyU.png)
+1. 
+![](https://i.imgur.com/VCHbWyU.png)
 
 2.
 
