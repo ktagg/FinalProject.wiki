@@ -16,9 +16,9 @@
  
 **UML State Diagrams**
 ***
-1. 
+1. Opening the game
 ![](https://i.imgur.com/uFlmufK.png)
-2.
+2. Playing the game
 ![](https://i.imgur.com/VItymjM.png)
 ***
 
