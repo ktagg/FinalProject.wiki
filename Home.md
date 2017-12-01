@@ -20,7 +20,7 @@
 1. Opening the game
 ![](https://i.imgur.com/OzfzbBT.png)
 2. Playing the game
-![](https://i.imgur.com/VItymjM.png)
+![](https://i.imgur.com/oHqaSNc.png)
 ***
 
 **UML Deployment/Component Diagram**
