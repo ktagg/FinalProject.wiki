@@ -10,7 +10,8 @@
 1. Gameplay Activity Diagram
 ![](https://i.imgur.com/OKd6tmP.png)
 
-2. 
+2. Shop Activity Diagram
+![](https://i.imgur.com/tULvN9J.png)
 
 ***
  
