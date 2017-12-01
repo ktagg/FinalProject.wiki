@@ -25,6 +25,7 @@
 
 **UML Deployment/Component Diagram**
 ***
+![](https://i.imgur.com/a3eRfBg.png)
 
 
 
